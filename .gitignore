@@ -36,4 +36,8 @@ next-env.d.ts
 *.pdf
 trash/
 tmp/
-config.bat
+
+# env files (secrets) - restored after malware removed the rule
+.env
+.env.*
+!.env.example
